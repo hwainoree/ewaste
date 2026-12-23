@@ -15,11 +15,11 @@
       ],
       "url": "apps/calendar-studio/",
       "cover": "assets/covers/calendar.svg",
-      "model": "gpt-6.1-sol",
+      "model": "gpt-6.1-sol / gpt-6.3-astra",
       "cost": null,
       "prompt": null,
       "promptflow": [],
-      "provenance": "Rebuilt from the owner\u2019s printable-calendar requirements. Verified standalone HTML with local-only data and browser Save as PDF. Cover is original artwork."
+      "provenance": "Editor redesign: gpt-6.3-astra. Rebuilt from the owner\u2019s printable-calendar requirements. Verified standalone HTML with local-only data and browser Save as PDF. Cover is original artwork."
     },
     {
       "id": "pomodoro",
