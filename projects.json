@@ -7,7 +7,10 @@
       "description": "A focus timer. One task, one session, a little less noise.",
       "type": "external",
       "category": "Productivity",
-      "tags": ["focus", "timer"],
+      "tags": [
+        "focus",
+        "timer"
+      ],
       "url": "https://pomodoro.hn.yaaha.net",
       "repository": "https://github.com/hwainoree/pomodoro",
       "cover": "assets/covers/pomodoro.svg",
@@ -18,44 +21,16 @@
       "provenance": "Project name, endpoint and repository supplied by the gallery owner. Cover is original gallery artwork, not a screenshot."
     },
     {
-      "id": "limmatplatz-fondue-fight",
-      "title": "Limmatplatz Fondue Fight",
-      "description": "Fondue meets a fight at Limmatplatz. An experiment from the owner's collection.",
-      "type": "external",
-      "category": "Play",
-      "tags": ["fondue", "limmatplatz"],
-      "url": "https://st.hn.yaaha.net",
-      "repository": "https://github.com/hwainoree/st",
-      "cover": "assets/covers/fondue.svg",
-      "model": null,
-      "cost": null,
-      "prompt": null,
-      "promptflow": [],
-      "provenance": "Project name, endpoint and repository supplied by the gallery owner. Cover is original gallery artwork, not a screenshot."
-    },
-    {
-      "id": "self-evolve-mcp",
-      "title": "Self Evolve MCP",
-      "description": "An MCP endpoint, not a browser app. Inspect the source or connect with a compatible MCP client.",
-      "type": "api",
-      "category": "Tools",
-      "tags": ["mcp", "api"],
-      "url": "https://mcm.hn.yaaha.net/mcp",
-      "repository": "https://github.com/hwainoree/self-evolve-mcp",
-      "cover": "assets/covers/mcp.svg",
-      "model": null,
-      "cost": null,
-      "prompt": null,
-      "promptflow": [],
-      "provenance": "Project name, MCP endpoint and repository supplied by the gallery owner. Live protocol compatibility is not verified by this static gallery."
-    },
-    {
       "id": "color-playground",
       "title": "Color Playground",
       "description": "Turn three dials. Find a color. A tiny, working app that lives right here in the collection.",
       "type": "bundled",
       "category": "Design",
-      "tags": ["built-in demo", "color", "creative"],
+      "tags": [
+        "built-in demo",
+        "color",
+        "creative"
+      ],
       "url": "apps/color-playground/",
       "cover": "assets/covers/color.svg",
       "model": null,
