@@ -2,6 +2,26 @@
   "version": 1,
   "projects": [
     {
+      "id": "calendar-studio",
+      "title": "Calendar Studio",
+      "description": "Create a printable annual photo calendar with editable days, holidays and birthdays. Save projects and print A4 or A3 PDFs.",
+      "type": "bundled",
+      "category": "Productivity",
+      "tags": [
+        "calendar",
+        "print",
+        "photos",
+        "offline"
+      ],
+      "url": "apps/calendar-studio/",
+      "cover": "assets/covers/calendar.svg",
+      "model": "gpt-6.1-sol",
+      "cost": null,
+      "prompt": null,
+      "promptflow": [],
+      "provenance": "Rebuilt from the owner\u2019s printable-calendar requirements. Verified standalone HTML with local-only data and browser Save as PDF. Cover is original artwork."
+    },
+    {
       "id": "pomodoro",
       "title": "Pomodoro",
       "description": "A focus timer. One task, one session, a little less noise.",
