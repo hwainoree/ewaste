@@ -1,0 +1,19 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Add your app — eWaste</title><link rel="icon" href="../assets/favicon.svg"><link rel="stylesheet" href="../assets/style.css"></head><body><main class="docs"><a class="text-link" href="../">← Back to the collection</a><p class="eyebrow">KEEP THE GOOD STUFF IN CIRCULATION</p><h1>Fork it. Fill it.<br><span>Pass it on.</span></h1><p>eWaste is a static gallery, not a platform. Keep your apps wherever you like. Add a little context and give them another life.</p><h2>Add an app</h2><ol><li>Fork <a href="https://github.com/hwainoree/ewaste">hwainoree/ewaste</a> or open a pull request.</li><li>Edit <code>projects.json</code>. Supply a unique lowercase <code>id</code>, title, description, type and URL.</li><li>For bundled apps put the actual static page in <code>apps/&lt;slug&gt;/index.html</code>. Use relative paths; <code>../../</code> returns home.</li><li>Use <code>external</code> for web apps and <code>api</code> for endpoints. External URLs and source repositories must use HTTPS.</li><li>Run <code>npm test</code> and <code>npm run build</code>, then preview with <code>npm run serve</code>.</li></ol><pre>{
+  "id": "your-app",
+  "title": "Your App",
+  "description": "What it actually does.",
+  "type": "bundled",
+  "url": "apps/your-app/",
+  "category": "Tools",
+  "tags": ["useful"],
+  "model": null,
+  "cost": null,
+  "prompt": null,
+  "promptflow": []
+}</pre><h2>Context, not invented numbers</h2><p>Model, cost, original prompt and full promptflow are optional. Missing values display <strong>Not recorded</strong>. Don't guess. Cost uses <code>{ "amount": 1.23, "currency": "USD" }</code>; use zero only if it is actually recorded. Promptflow is an ordered array of <code>{ "label": "Iteration 1", "text": "Full original prompt" }</code>. Never publish secrets or private prompts.</p><p>Optional cover artwork goes in <code>assets/covers/&lt;slug&gt;.svg</code>. The originals are abstract circuit-board illustrations, not app screenshots. Repository and provenance fields help explain where an experiment came from.</p><h2 id="link-galleries">Link your eWaste</h2><p>Fork the gallery and publish it with GitHub Pages. Set <strong>Settings → Pages → Source: GitHub Actions</strong>. Then request a link by opening an issue or pull request with the name and URL of your real gallery.</p><p>Maintainers curate the top-level <code>galleries</code> array in <code>projects.json</code>:</p><pre>"galleries": [
+  {
+    "name": "A real gallery name",
+    "url": "https://someone.github.io/their-gallery/",
+    "description": "Optional short description"
+  }
+]</pre><p>These are links, not automatically fetched catalogs. No arbitrary remote JSON is loaded and no reciprocal link is assumed. The initial list is empty rather than populated with imaginary galleries.</p><h2>Static means public</h2><p>The build uses an asset allowlist and rejects symlinks. It publishes only the gallery, static assets, bundled apps and this guide—not repository files, tests, scripts or dependencies. JavaScript and all app content are public; never include credentials. See <a href="https://github.com/hwainoree/ewaste#readme">the repository README</a> for the full schema, allowed asset types and MIT license.</p></main></body></html>
